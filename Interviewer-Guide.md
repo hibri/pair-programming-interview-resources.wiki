@@ -28,7 +28,7 @@ don’t rush in immediately. There could be a method to the
 madness. Ask them why, and then guide them back to the
 correct implementation.
 
-*Give hints to see if the candidate notices that they are heading
+* Give hints to see if the candidate notices that they are heading
 in the wrong direction.
 
 * Always guide them to take small steps.
