@@ -18,17 +18,16 @@ The interface to your checkout can be anything you like but we’d suggest passi
        goods.split(//).each { |item| co.scan(item) }
        co.total
     end
-
-   def test_totals
-     assert_equal(  0, price(""))
-     assert_equal( 50, price("A"))
-     assert_equal( 80, price("AB"))
-     assert_equal(115, price("CDBA"))
-
-     assert_equal(100, price("AA"))
-     assert_equal(130, price("AAA"))
-     assert_equal(175, price("AAABB"))
-   end
+    
+    def test_totals
+      assert_equal(  0, price(""))
+      assert_equal( 50, price("A"))
+      assert_equal( 80, price("AB"))
+      assert_equal(115, price("CDBA"))
+      assert_equal(100, price("AA"))
+      assert_equal(130, price("AAA"))
+      assert_equal(175, price("AAABB"))
+    end
 
 credits: adapted from Dave Thomas http://codekata.pragprog.com/2007/01/kata_nine_back_.html
 
