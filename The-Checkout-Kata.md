@@ -9,7 +9,8 @@ We’re going to see how far we can get in implementing a supermarket checkout t
     D     15
 
 Our checkout accepts items in any order, so that if we scan a B, an A, and another B, we’ll recognize the two B’s and price them at 45 (for a total price so far of 95).
-Getting Started
+
+# Getting Started
 
 The interface to your checkout can be anything you like but we’d suggest passing in a string of SKUs to begin with. Here are the first few tests from a Ruby implementation, but feel free to use any language, and write the tests in any order you prefer:
 
