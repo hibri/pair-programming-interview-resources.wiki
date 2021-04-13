@@ -2,7 +2,7 @@
 
 * The interviewer will help you along.
 
-* Treat he interviewer as if he/she is your potential
+* Treat the interviewer as if he/she is your potential
 teammate.
 
 * You don’t need to solve the problem by yourself. If you
@@ -21,7 +21,7 @@ you don’t mind”
 * Listen to what the interviewer says. They maybe offering
 hints on the correct path to take.
 
-* Take small steps. You should always be able to go to a
+* Take small steps. You should always be able to get to a
 green state quickly.
 
 * Stick to the red, green and refactor steps.
